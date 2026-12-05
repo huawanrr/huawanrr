@@ -1,39 +1,27 @@
-<!-- GitHub 个人主页 README：放进名为 huawanrr 的公开仓库根目录即可生效 -->
+<a href="https://huawanrr.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="huawan" width="100%"></picture></a>
 
-### huawan
+<br>
 
-AI 系统 / LLM 推理方向的学生，在济南 · 山东财经大学。
+**关于** —— 山东财经大学学生，关注 LLM 推理系统：推理引擎、算子与调度，以及让模型在国产 GPU（MetaX）上跑得更快。
 
-<!-- TODO：把下面这句换成你自己的话 -->
-关心模型怎样在真实硬件上跑得更快：推理引擎、算子、调度。
+### 在做
 
-[网站](https://huawanrr.github.io/) · [笔记](https://huawanrr.github.io/notes/) · <!-- TODO：邮箱 --> [邮箱](mailto:hello@example.com)
+<a href="https://github.com/huawanrr/MetaX-InferLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-MetaX-InferLab-dark.svg"><img src="./assets/card-MetaX-InferLab-light.svg" width="49%" alt="MetaX-InferLab"></picture></a> <a href="https://github.com/huawanrr/nano-vllm101"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nano-vllm101-dark.svg"><img src="./assets/card-nano-vllm101-light.svg" width="49%" alt="nano-vllm101"></picture></a>
+
+<a href="https://github.com/huawanrr/multi-paradigm-operator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-multi-paradigm-operator-dark.svg"><img src="./assets/card-multi-paradigm-operator-light.svg" width="49%" alt="multi-paradigm-operator"></picture></a> <a href="https://github.com/huawanrr/huawanrr.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-huawanrr.github.io-dark.svg"><img src="./assets/card-huawanrr.github.io-light.svg" width="49%" alt="huawanrr.github.io"></picture></a>
+
+### 也在关注
+
+<sub><a href="https://github.com/huawanrr/vllm-rlt">vllm-rlt</a> · <a href="https://github.com/huawanrr/Strata-metax">Strata-metax</a> · <a href="https://github.com/huawanrr/tilelang-metax">tilelang-metax</a> · <a href="https://github.com/huawanrr/llaisys-26s">llaisys-26s</a> · <a href="https://github.com/huawanrr/agent-autoloop">agent-autoloop</a></sub>
+
+### 学过
+
+<sub><a href="https://github.com/huawanrr/CS61A-Assignments">CS61A</a> · <a href="https://github.com/huawanrr/EECS498">EECS498</a> · <a href="https://github.com/huawanrr/learning-cxx">learning-cxx</a> · <a href="https://github.com/huawanrr/MIT-Web-Development-Crash-Course">MIT Web Dev</a></sub>
+
+### 工具
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,c,pytorch,linux,docker,git,vscode&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,linux,docker,git,vscode&theme=light&perline=8" alt="Tools" height="40"></picture>
 
 ---
 
-**在做**
-
-| | |
-| --- | --- |
-| [MetaX-InferLab](https://github.com/huawanrr/MetaX-InferLab) | 4×MetaX C500 上的 Gemma 4 推理实验、复现脚本与实测记录 |
-| [nano-vllm101](https://github.com/huawanrr/nano-vllm101) | 从零读懂一个最小 vLLM 推理引擎 <!-- TODO：确认描述 --> |
-| [multi-paradigm-operator](https://github.com/huawanrr/multi-paradigm-operator) | 多编程范式的算子实现 <!-- TODO：确认描述 --> |
-
-**参与 / 跟进**
-
-[vllm-rlt](https://github.com/huawanrr/vllm-rlt) ·
-[Strata-metax](https://github.com/huawanrr/Strata-metax) ·
-[tilelang-metax](https://github.com/huawanrr/tilelang-metax) ·
-[llaisys](https://github.com/huawanrr/llaisys-26s) ·
-[agent-autoloop](https://github.com/huawanrr/agent-autoloop)
-
-**学过**
-
-[CS61A](https://github.com/huawanrr/CS61A-Assignments) ·
-[EECS498](https://github.com/huawanrr/EECS498) ·
-[learning-cxx](https://github.com/huawanrr/learning-cxx) ·
-[MIT Web Dev](https://github.com/huawanrr/MIT-Web-Development-Crash-Course)
-
-**常用**
-
-`Python` `C++` `CUDA` `PyTorch` `vLLM` `Triton / TileLang` `Linux` <!-- TODO：按实际增删 -->
+<sub>网站 <a href="https://huawanrr.github.io/">huawanrr.github.io</a> · 笔记 <a href="https://huawanrr.github.io/notes/">/notes</a></sub>
